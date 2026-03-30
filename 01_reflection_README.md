@@ -1,8 +1,8 @@
-# Reflection Workflow (agentic_architectures/01_reflection_fixed.py)
+# Self-Reflection Workflow
 
 ## Overview
 
-This project implements a self-reflection code generation pipeline using LangChain + Groq (or OpenRouter) models. It does 3 main steps:
+This project implements a self-reflection code generation pipeline using LangChain + LangGraph + Groq models. It does 3 main steps:
 
 1. `generator_node`: creates an initial Python code draft for a user request.
 2. `critic_node`: analyzes the draft for logical issues and efficiency, outputs concise critique.
@@ -69,7 +69,7 @@ def find_missing_number(nums):
 ## Usage
 
 ```bash
-python agentic_architectures/01_reflection_fixed.py
+python Agentic-architectures/01_reflection.py
 ```
 
 Then inspect console output for the full reflection lifecycle and code evaluation status.
